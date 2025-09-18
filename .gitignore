@@ -52,3 +52,12 @@ CodeCoverage/
 *.VisualState.xml
 TestResult.xml
 nunit-*.xml
+
+.idea
+.vs
+.vscode
+*.user
+**/bin
+**/obj
+**/publish
+**/Logs%
